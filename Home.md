@@ -1,5 +1,7 @@
 Welcome to the OHCFS wiki!
 
+[Info on Python unit testing](http://www.blog.pythonlibrary.org/2011/03/09/python-102-an-intro-to-tdd-and-unittest/)
+
 # Old Evernote Notes
 
 Need help cleaning these up.
