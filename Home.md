@@ -48,8 +48,8 @@ field             | type        | null     | notes
 ------------------|-------------|----------|----------------------------------------------
 fuel_record_id    | INT         | Not NULL | Primary key, auto-increment
 vehicle_id        | INT         | Not NULL | Foreign key
-fuel_used	FLOAT / INT	Not NULL	Which would be better?
-date	INT	Not NULL	Encode the date in some sort of absolute number?
+fuel_used	  | FLOAT / INT | Not NULL | Which would be better?
+date              | INT         | Not NULL | Encode the date in some sort of absolute number?
 
 expense
 expense_id	INT	Not NULL	Primary key, auto-increment
