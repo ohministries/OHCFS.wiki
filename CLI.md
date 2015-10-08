@@ -16,7 +16,7 @@ ohcfs add
 
 -----
 
-    ohcfs topsheet add today nathan chris
+    ohcfs topsheet add today john joe
     Cash? 20
     Checks? 57
     PD checks? 12
@@ -29,8 +29,8 @@ ohcfs add
     
     Please confirm:
     
-    Student: Nathan Arthur
-    Leader: Chris Miller
+    Student: John Doe
+    Leader: Joe Doe
     
     Cash = 20
     Checks = 57
@@ -49,12 +49,12 @@ ohcfs add
 
 -----
 
-    ohcfs topsheet add nat chris
+    ohcfs topsheet add jos joh
     Which student are you referencing?
     
-    1 Nathan Arthur
-    2 Natasha Brown
-    3 Nathalie Cordova
+    1 Josh Doe
+    2 Josiah Doe
+    3 Joshua Doe
     
     Student: 1
 
@@ -78,9 +78,9 @@ ohcfs add
     
     Student | Donations
     --------|-----------
-    Nathan  | $ 50
-    Teresa  | $ 50
-    Duncan  | $ 50
+    John    | $ 50
+    Josh    | $ 50
+    Joe     | $ 50
     
     Total Received = ...
     Total Donations = ...
@@ -88,15 +88,15 @@ ohcfs add
 
 -----
 
-    ohcfs student add Nathan Arthur
+    ohcfs student add John Doe
 
     ohcfs student list
     
-    1 Nathan Arthur
+    1 John Doe
 
 -----
 
-    ohcfs leader add Chris Miller
+    ohcfs leader add Joe Doe
 
 -----
 
